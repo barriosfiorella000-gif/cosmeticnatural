@@ -1,0 +1,28 @@
+body {
+    background-color: #e78c8c;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+header {
+    background-color: #f5b3c7;
+    color: black ;
+    padding: 20px;
+}
+
+h2 {
+    color: #f565ca;
+}
+
+p {
+    font-size: 18px;
+}
+
+footer {
+    background-color: #ebbac8;
+    color: white;
+    padding: 15px;
+}
+h1 {
+    color: #eb1b1b;
+}
